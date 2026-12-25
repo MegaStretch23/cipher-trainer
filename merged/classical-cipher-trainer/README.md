@@ -86,4 +86,4 @@ node tests/readme.test.js                   # the README transcript equals the C
 
 ## Related
 
-Unrelated to ciphers but also puzzle software from the same author: a paid solver for packing puzzles, [Packing Puzzle Solver Pro](https://gumroad.com/l/wmuhsu) (pentomino and custom piece sets, separate product). This project is free and MIT licensed.
+Unrelated to ciphers but also puzzle software from the same author: a paid solver for packing puzzles, [Packing Puzzle Solver Pro](https://gumroad.com/l/wmuhsu?utm_source=github&utm_medium=readme&utm_campaign=cipher-trainer) (pentomino and custom piece sets, separate product). This project is free and MIT licensed.
